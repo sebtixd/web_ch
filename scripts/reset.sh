@@ -6,8 +6,8 @@ docker compose down -v
 docker compose up -d --build
 echo "Challenge reset. Waiting for the API..."
 for _ in $(seq 1 40); do
-  if curl -fsS http://127.0.0.1:8080/api/health >/dev/null 2>&1; then
-    echo "Ready at http://localhost:8080"
+  if curl -fsS http://127.0.0.1:5727/api/health >/dev/null 2>&1; then
+    echo "Ready at http://localhost:5727"
     exit 0
   fi
   sleep 1

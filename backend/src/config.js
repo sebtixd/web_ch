@@ -29,7 +29,7 @@ const databaseUrl =
   'postgres://ghostcloud:ghostcloud@localhost:5432/ghostcloud';
 
 module.exports = {
-  port: Number(process.env.PORT || 3000),
+  port: Number(process.env.PORT || 5727),
   databaseUrl,
   jwtSecret: process.env.JWT_SECRET || 'local-development-only-secret-change-me',
   jwtIssuer: 'ghostcloud-api',

@@ -2,7 +2,7 @@
 # Organizer convenience: reproduce the intended exploitation chain with curl.
 set -euo pipefail
 
-BASE="${BASE_URL:-http://127.0.0.1:8080}"
+BASE="${BASE_URL:-http://127.0.0.1:5727}"
 EMAIL="${PLAYER_EMAIL:-m.chen@northstar.io}"
 PASSWORD="${PLAYER_PASSWORD:-GhostCloud2026!}"
 

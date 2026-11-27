@@ -13,6 +13,6 @@ You have been provided with a standard member account on the platform:
 - **Email:** `m.chen@northstar.io`
 - **Password:** `GhostCloud2026!`
 
-The application is available at `http://localhost:8080`.
+The application is available at `http://localhost:5727`.
 
 Submit the flag exactly as found, wrapped in the `cybertrace{...}` format.

@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-const BASE = (process.env.BASE_URL || 'http://127.0.0.1:3000').replace(/\/$/, '');
+const BASE = (process.env.BASE_URL || 'http://127.0.0.1:5727').replace(/\/$/, '');
 const PASSWORD = 'GhostCloud2026!';
 const FLAG = 'cybertrace{ghosts_live_between_tenants}';
 

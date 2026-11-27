@@ -13,6 +13,6 @@ COPY backend/package*.json ./
 RUN npm ci --omit=dev
 COPY backend/ ./
 COPY --from=frontend-build /build/dist ./public
-ENV NODE_ENV=production PORT=3000
-EXPOSE 3000
+ENV NODE_ENV=production PORT=5727
+EXPOSE 5727
 CMD ["node", "src/index.js"]
